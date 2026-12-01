@@ -33,15 +33,15 @@ window.PONTOMED = {
       "avaliacoes": 20
     },
     {
-      "id": "gavea",
-      "nome": "Gávea",
+      "id": "tijuca",
+      "nome": "Tijuca",
       "prep": "da",
-      "endereco": "Av. Bartolomeu Mitre, 630, Loja G, Gávea",
-      "whatsapp": "5521968821036",
-      "horario": "Seg a Sex: 8h às 18h · Sáb: 8h às 14h · Dom: fechado",
+      "endereco": "Rua Conde de Bonfim, 289, Tijuca",
+      "whatsapp": "5521984723688",
+      "horario": "Seg a Sex: 9h às 19h · Sáb: 9h às 14h · Dom: fechado",
       "horarioSchema": [
-        "Mo-Fr 08:00-18:00",
-        "Sa 08:00-14:00"
+        "Mo-Fr 09:00-19:00",
+        "Sa 09:00-14:00"
       ],
       "nota": "4,7",
       "avaliacoes": 9
