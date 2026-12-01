@@ -17,6 +17,9 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
 
+# Loja da Gavea fechou: o endereco antigo vai para a lista de lojas
+RewriteRule ^loja-gavea(/.*)?$ /lojas [R=301,L]
+
 # 3) Tirar a barra final: /muletas/ -> /muletas
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^(.+)/$ /$1 [L,R=301]

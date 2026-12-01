@@ -97,7 +97,7 @@ FOOTER = """<footer class="rodape">
   <div class="wrap cols">
     <div><h3>Ponto Med</h3><p>Aluguel e venda de materiais hospitalares no Rio de Janeiro.</p><p>Tel.: <a href="tel:+552120426767" data-track="telefone">(21) 2042-6767</a></p></div>
     <div><h3>Produtos</h3><ul><li><a href="/cadeira-de-rodas">Cadeira de rodas</a></li><li><a href="/muletas">Muletas</a></li><li><a href="/andadores">Andadores</a></li><li><a href="/cadeira-de-banho">Cadeira de banho</a></li><li></ul></div>
-    <div><h3>Lojas</h3><ul><li><a href="/loja-leblon">Leblon</a></li><li><a href="/loja-gavea">Gávea</a></li><li><a href="/loja-copacabana">Copacabana</a></li><li><a href="/loja-laranjeiras">Laranjeiras</a></li></ul></div>
+    <div><h3>Lojas</h3><ul><li><a href="/loja-leblon">Leblon</a></li><li><a href="/loja-tijuca">Tijuca</a></li><li><a href="/loja-copacabana">Copacabana</a></li><li><a href="/loja-laranjeiras">Laranjeiras</a></li></ul></div>
     <div><h3>Institucional</h3><ul><li><a href="/perguntas-frequentes">Perguntas frequentes</a></li></ul></div>
   </div>
   <div class="wrap"><p>© <span data-ano></span> Ponto Med. Todos os direitos reservados. <span data-site="razaoSocial"></span> · CNPJ <span data-site="cnpj"></span></p></div>
@@ -303,7 +303,7 @@ def lp_page(slug, p):
 <section class="cta-final">
   <div class="wrap">
     <h2>Fale agora com a loja mais próxima</h2>
-    <p>Leblon, Gávea, Copacabana e Laranjeiras.</p>
+    <p>Leblon, Tijuca, Copacabana e Laranjeiras.</p>
     <div class="hero-cta" style="justify-content:center">
       <button class="btn btn--branco" data-wa data-tipo="aluguel">Alugar pelo WhatsApp</button>
       <button class="btn btn--branco" data-wa data-tipo="venda">Comprar pelo WhatsApp</button>
@@ -395,10 +395,10 @@ def institucionais():
     body = f"""{crumbs(crumb)}
 <section class="hero-soft"><div class="wrap">
 <h1>Lojas Ponto Med no Rio de Janeiro</h1>
-<p class="lead">São 4 lojas: Leblon, Gávea, Copacabana e Laranjeiras. Escolha a mais próxima de você, veja endereço, horário e fale direto no WhatsApp da loja.</p>
+<p class="lead">São 4 lojas: Leblon, Tijuca, Copacabana e Laranjeiras. Escolha a mais próxima de você, veja endereço, horário e fale direto no WhatsApp da loja.</p>
 {lojas_grid()}
 </div></section>"""
-    page("/lojas","4 Lojas de Materiais Hospitalares no Rio de Janeiro | Ponto Med","Lojas Ponto Med no Leblon, Gávea, Copacabana e Laranjeiras. Aluguel e venda de cadeira de rodas, muletas e andadores. Escolha a mais próxima.",body,bc_schema(crumb),priority="0.9")
+    page("/lojas","4 Lojas de Materiais Hospitalares no Rio de Janeiro | Ponto Med","Lojas Ponto Med no Leblon, Tijuca, Copacabana e Laranjeiras. Aluguel e venda de cadeira de rodas, muletas e andadores. Escolha a mais próxima.",body,bc_schema(crumb),priority="0.9")
 
     # faq geral
     faq = [
@@ -410,7 +410,7 @@ def institucionais():
      ("Vocês entregam?","Informamos as condições de entrega pelo WhatsApp da loja escolhida."),
      ("Posso comprar depois de alugar?","Consulte as condições no WhatsApp da loja."),
      ("Quais produtos vocês oferecem?","Cadeira de rodas, muletas, andadores e cadeira de banho, para aluguel e venda."),
-     ("Quais lojas vocês têm?","Leblon, Gávea, Copacabana e Laranjeiras, no Rio de Janeiro."),
+     ("Quais lojas vocês têm?","Leblon, Tijuca, Copacabana e Laranjeiras, no Rio de Janeiro."),
      ("Como peço valores?","Os valores aparecem nas páginas dos produtos. Quando houver dúvida, chame a loja pelo WhatsApp.")]
     crumb = [("Início","/"),("Perguntas frequentes","/perguntas-frequentes")]
     body = f"""{crumbs(crumb)}
@@ -450,7 +450,7 @@ def home_page():
       <div class="hero-lojas">
         <span class="hero-lojas__titulo">Atendemos perto de você:</span>
         <div class="hero-lojas__lista" data-lojas-pills>
-          <noscript><a href="/loja-copacabana">Copacabana</a><a href="/loja-gavea">Gávea</a><a href="/loja-laranjeiras">Laranjeiras</a><a href="/loja-leblon">Leblon</a></noscript>
+          <noscript><a href="/loja-copacabana">Copacabana</a><a href="/loja-tijuca">Tijuca</a><a href="/loja-laranjeiras">Laranjeiras</a><a href="/loja-leblon">Leblon</a></noscript>
         </div>
       </div>
     </div>
@@ -516,7 +516,7 @@ def home_page():
   </div>
 </section>"""
     page("/", "Aluguel e Venda de Materiais Hospitalares no RJ | Ponto Med",
-         "Alugue ou compre cadeira de rodas, muletas, andadores e cadeira de banho no Rio de Janeiro. 4 lojas: Leblon, Gávea, Copacabana e Laranjeiras. Chame no WhatsApp.",
+         "Alugue ou compre cadeira de rodas, muletas, andadores e cadeira de banho no Rio de Janeiro. 4 lojas: Leblon, Tijuca, Copacabana e Laranjeiras. Chame no WhatsApp.",
          body, schema, sitemap=False)
 
 
@@ -533,7 +533,7 @@ def modelo_page(slug, p, x):
       (f"Posso alugar {nome_l}?", f"Sim. O aluguel é mensal. Consulte o valor e as condições no WhatsApp da loja mais próxima."),
       (f"Posso comprar {nome_l}?", "Sim. Escolha a loja mais próxima e fale direto no WhatsApp para confirmar a disponibilidade e o valor."),
       ("Como escolho a loja?", "Ao clicar em Alugar ou Comprar, você vê as lojas e escolhe a mais próxima. A mensagem já vai pronta.")]
-    desc = f"{nome}: alugar ou comprar no Rio de Janeiro. {x['destaques'][0]}. Aluguel mensal e venda pelo WhatsApp. Leblon, Gávea, Copacabana e Laranjeiras."
+    desc = f"{nome}: alugar ou comprar no Rio de Janeiro. {x['destaques'][0]}. Aluguel mensal e venda pelo WhatsApp. Leblon, Tijuca, Copacabana e Laranjeiras."
     title = f"{nome}: Aluguel e Venda no RJ | Ponto Med"
     schema = jl({"@context":"https://schema.org","@type":"Product","name":nome,"description":f"{nome}. "+" ".join(x["destaques"]),"image":x["img"].replace("/400x400/","/800x800/"),"brand":{"@type":"Organization","name":"Ponto Med"},"category":p["nome"],"url":DOM+path}, ' id="schema-produto"') + chr(10) + bc_schema(crumb) + chr(10) + faq_schema(faq)
     desc_sec = f'''<section>

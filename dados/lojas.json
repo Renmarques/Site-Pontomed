@@ -16,20 +16,20 @@
     "texto": "A loja do Leblon recebe quem mora ou trabalha na parte nobre da Zona Sul, entre a Lagoa e a Barra. É um bom ponto para moradores do Leblon e de Ipanema que precisam alugar ou comprar um equipamento de mobilidade sem pegar trânsito. Se você mora em São Conrado ou no Jardim Botânico, também pode chamar a loja pelo WhatsApp e combinar a retirada ou a entrega."
   },
   {
-    "id": "gavea",
-    "nome": "Gávea",
+    "id": "tijuca",
+    "nome": "Tijuca",
     "prep": "da",
-    "prep_titulo": "na Gávea",
-    "endereco": "Av. Bartolomeu Mitre, 630, Loja G, Gávea",
-    "whatsapp": "5521968821036",
-    "horario": "Seg a Sex: 8h às 18h · Sáb: 8h às 14h · Dom: fechado",
+    "prep_titulo": "na Tijuca",
+    "endereco": "Rua Conde de Bonfim, 289, Tijuca",
+    "whatsapp": "5521984723688",
+    "horario": "Seg a Sex: 9h às 19h · Sáb: 9h às 14h · Dom: fechado",
     "horarioSchema": [
-      "Mo-Fr 08:00-18:00",
-      "Sa 08:00-14:00"
+      "Mo-Fr 09:00-19:00",
+      "Sa 09:00-14:00"
     ],
     "nota": "4,7",
     "avaliacoes": 9,
-    "texto": "A loja da Gávea atende as famílias da região da Lagoa e do Jardim Botânico, perto do Leblon e de São Conrado. Muita gente chama a loja para alugar cadeira de rodas ou andador durante a recuperação de uma cirurgia, e o atendimento pelo WhatsApp ajuda a combinar o melhor dia e horário para retirar ou receber o equipamento."
+    "texto": "A loja da Tijuca atende a Zona Norte, com foco nos moradores da Tijuca, de Vila Isabel, do Grajaú, do Maracanã e do Andaraí. Quem mora nessa região encontra aqui cadeira de rodas, muletas, andadores e outros equipamentos para aluguel e venda, com atendimento direto pelo WhatsApp da loja."
   },
   {
     "id": "copacabana",
