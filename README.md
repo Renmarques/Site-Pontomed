@@ -79,7 +79,7 @@ Cada categoria é uma lista de produtos. Exemplo de um produto:
 
 - **Lojas** (`dados/lojas.json`): endereço, WhatsApp (só números, com 55 e DDD), horário e o texto de apresentação de cada loja.
 - **Telefone, razão social, CNPJ, nota e quantidade de avaliações** (`dados/site.json`).
-- **Depoimentos** (`dados/site.json`, lista `depoimentos`): hoje são **genéricos e temporários**. Troque por avaliações reais do Google (nome e texto). Para esconder a seção, deixe a lista vazia `[]`.
+- **Depoimentos** (`dados/site.json`, lista `depoimentos`): a lista está **vazia**, então os cartões não aparecem. Para mostrar, coloque apenas **avaliações reais** do Google, no formato `{ "nome": "Nome como aparece no Google", "texto": "Texto da avaliação" }`.
 - **Anos de mercado:** preencha `anosDeMercado` em `site.json` (ex.: `"12"`). Enquanto estiver vazio, não aparece.
 
 ## Antes de divulgar (lançamento)
