@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import json, os, re, sys, shutil, datetime
+import json, os, re, sys, shutil, datetime, hashlib
 from html import escape
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -67,7 +67,7 @@ def head(title, desc, path, og_type="website", schema="", noindex=False, canon_p
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v={CSS_V}">
 {schema}
 </head>
 """
@@ -176,6 +176,15 @@ def escrever_data_js():
         f.write(cab + corpo)
 
 escrever_data_js()
+
+def _versao(rel):
+    """Codigo curto do conteudo do arquivo: muda quando o arquivo muda, e o cache antigo deixa de valer."""
+    with open(os.path.join(SITE, rel), "rb") as f:
+        return hashlib.md5(f.read().replace(b"\r\n", b"\n")).hexdigest()[:8]
+
+CSS_V = _versao("assets/css/style.css")
+for _js in ("data.js", "whatsapp.js", "main.js"):
+    SCRIPTS = SCRIPTS.replace('/assets/js/%s"' % _js, '/assets/js/%s?v=%s"' % (_js, _versao("assets/js/" + _js)))
 
 def lojas_grid():
     return '<div class="grid" data-lojas-lista></div>'
