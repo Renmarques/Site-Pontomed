@@ -617,7 +617,17 @@ shutil.copyfile(os.path.join(SITE, "404", "index.html"), os.path.join(SITE, "404
 
 # robots.txt
 if INDEXAR:
-    rb = "User-agent: *\nAllow: /\nDisallow: /lp/\n\nSitemap: " + DOM + "/sitemap.xml\n"
+    _bots = ["Googlebot", "Googlebot-Image", "Google-Extended", "AdsBot-Google", "Mediapartners-Google",
+             "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
+             "anthropic-ai", "PerplexityBot", "Perplexity-User", "Applebot", "Applebot-Extended",
+             "meta-externalagent", "meta-externalfetcher", "FacebookBot", "Amazonbot", "DuckDuckBot", "DuckAssistBot",
+             "MistralAI-User", "cohere-ai", "YouBot", "CCBot"]
+    # Cada bot com grupo proprio ignora o grupo "*", por isso a regra de /lp/ se repete (AdsBot precisa ler as LPs).
+    rb = "# Buscadores e assistentes de IA: acesso liberado\n"
+    for _b in _bots:
+        rb += f"User-agent: {_b}\n"
+        rb += "Allow: /\n\n" if _b in ("AdsBot-Google", "Mediapartners-Google") else "Allow: /\nDisallow: /lp/\n\n"
+    rb += "User-agent: *\nAllow: /\nDisallow: /lp/\n\nSitemap: " + DOM + "/sitemap.xml\n"
 else:
     rb = "User-agent: *\nDisallow: /\n"
 open(os.path.join(SITE, "robots.txt"), "w", encoding="utf-8", newline="\n").write(rb)
