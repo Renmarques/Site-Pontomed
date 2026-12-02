@@ -1,3 +1,110 @@
+# Buscadores e assistentes de IA: acesso liberado
+User-agent: Googlebot
+Allow: /
+Disallow: /lp/
+
+User-agent: Googlebot-Image
+Allow: /
+Disallow: /lp/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /lp/
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+Disallow: /lp/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /lp/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /lp/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /lp/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /lp/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /lp/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /lp/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /lp/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /lp/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /lp/
+
+User-agent: Applebot
+Allow: /
+Disallow: /lp/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /lp/
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /lp/
+
+User-agent: meta-externalfetcher
+Allow: /
+Disallow: /lp/
+
+User-agent: FacebookBot
+Allow: /
+Disallow: /lp/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /lp/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /lp/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /lp/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /lp/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /lp/
+
+User-agent: YouBot
+Allow: /
+Disallow: /lp/
+
+User-agent: CCBot
+Allow: /
+Disallow: /lp/
+
 User-agent: *
 Allow: /
 Disallow: /lp/
