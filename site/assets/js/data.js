@@ -265,6 +265,156 @@ window.PONTOMED = {
           }
         }
       ]
+    },
+    "cama-hospitalar": {
+      "nome": "Cama hospitalar",
+      "modelos": [
+        {
+          "id": "eletrica-3-movimentos",
+          "nome": "Cama Hospitalar Elétrica 3 Movimentos",
+          "aluguel": {
+            "mensal": 430
+          },
+          "venda": {
+            "preco": 8000
+          }
+        },
+        {
+          "id": "eletrica-3-movimentos-luxo",
+          "nome": "Cama Hospitalar Elétrica 3 Movimentos Luxo",
+          "aluguel": {
+            "mensal": 490
+          },
+          "venda": {
+            "preco": 8500
+          }
+        },
+        {
+          "id": "poltrona-4-movimentos",
+          "nome": "Cama Hospitalar Poltrona 4 Movimentos",
+          "aluguel": {
+            "mensal": 600
+          },
+          "venda": {
+            "preco": 12100
+          }
+        },
+        {
+          "id": "eletrica-5-movimentos",
+          "nome": "Cama Hospitalar Elétrica 5 Movimentos Pilati",
+          "aluguel": {
+            "mensal": 550
+          },
+          "venda": {
+            "preco": 10500
+          }
+        },
+        {
+          "id": "magnum-3-movimentos",
+          "nome": "Cama Motorizada Magnum 3 Movimentos Pilati",
+          "aluguel": {
+            "mensal": 700
+          },
+          "venda": {
+            "preco": 10400
+          }
+        },
+        {
+          "id": "centauro-colchao-acoplado",
+          "nome": "Cama Motorizada Centauro com Colchão Acoplado Pilati",
+          "aluguel": {
+            "mensal": null
+          },
+          "venda": {
+            "preco": 6350
+          }
+        },
+        {
+          "id": "manual-3-movimentos",
+          "nome": "Cama Hospitalar Manual 3 Movimentos",
+          "aluguel": {
+            "mensal": 250
+          },
+          "venda": {
+            "preco": 4900
+          }
+        },
+        {
+          "id": "manual-2-movimentos",
+          "nome": "Cama Hospitalar Manual 2 Movimentos",
+          "aluguel": {
+            "mensal": null
+          },
+          "venda": {
+            "preco": 2400
+          }
+        },
+        {
+          "id": "berco-hospitalar",
+          "nome": "Berço Hospitalar Manual Mobimed",
+          "aluguel": {
+            "mensal": 600
+          },
+          "venda": {
+            "preco": null
+          }
+        },
+        {
+          "id": "colchao-pneumatico",
+          "nome": "Colchão Pneumático Anti Escaras Air Plus Dellamed",
+          "aluguel": {
+            "mensal": 90
+          },
+          "venda": {
+            "preco": 305
+          }
+        },
+        {
+          "id": "elevacao-eletrica",
+          "nome": "Elevação Elétrica para Cama Levita-Pro",
+          "aluguel": {
+            "mensal": 290
+          },
+          "venda": {
+            "preco": 2900
+          }
+        }
+      ]
+    },
+    "poltronas": {
+      "nome": "Poltronas",
+      "modelos": [
+        {
+          "id": "eletrica-massageador",
+          "nome": "Poltrona Elétrica com Massageador",
+          "aluguel": {
+            "mensal": 800
+          },
+          "venda": {
+            "preco": 7900
+          }
+        },
+        {
+          "id": "eletrica-lift",
+          "nome": "Poltrona Elétrica com Elevação (Lift)",
+          "aluguel": {
+            "mensal": 500
+          },
+          "venda": {
+            "preco": 4900
+          }
+        },
+        {
+          "id": "auxiliar-cuidador",
+          "nome": "Poltrona Reclinável para Acompanhante",
+          "aluguel": {
+            "mensal": 200
+          },
+          "venda": {
+            "preco": 2900
+          }
+        }
+      ]
     }
   }
 };

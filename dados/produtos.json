@@ -278,5 +278,233 @@
       "descricao": "Suporte anatômico para antebraço desenvolvido para proporcionar maior estabilidade, conforto e segurança durante o uso do andador posterior.",
       "contain": true
     }
+  ],
+  "cama-hospitalar": [
+    {
+      "id": "eletrica-3-movimentos",
+      "nome": "Cama Hospitalar Elétrica 3 Movimentos",
+      "aba": "Elétricas",
+      "img": "/assets/img/produtos/cama-eletrica-3-movimentos.webp",
+      "destaques": [
+        "3 movimentos elétricos: cabeceira, peseira e altura do leito",
+        "Grades basculantes de proteção inclusas",
+        "Estrutura em aço carbono com pintura eletrostática"
+      ],
+      "peso": "até 150 kg",
+      "aluguel": 430,
+      "venda": 8000,
+      "descricao": "Cama hospitalar elétrica com 3 movimentos, grades basculantes e regulagem de altura, indicada para oferecer conforto, segurança e praticidade no cuidado diário do paciente.",
+      "contain": true
+    },
+    {
+      "id": "eletrica-3-movimentos-luxo",
+      "nome": "Cama Hospitalar Elétrica 3 Movimentos Luxo",
+      "aba": "Elétricas",
+      "img": "/assets/img/produtos/cama-eletrica-3-movimentos-luxo.webp",
+      "destaques": [
+        "3 movimentos elétricos: cabeceira, peseira e altura",
+        "Controle remoto para ajustes rápidos e precisos",
+        "Grades laterais em PEAD resistentes e de fácil higienização"
+      ],
+      "peso": "até 180 kg",
+      "aluguel": 490,
+      "venda": 8500,
+      "descricao": "Cama hospitalar motorizada com 3 movimentos, regulagem de altura, grades em PEAD e rodízios com freio, desenvolvida para proporcionar conforto, segurança e praticidade em ambientes hospitalares e domiciliares.",
+      "contain": true
+    },
+    {
+      "id": "poltrona-4-movimentos",
+      "nome": "Cama Hospitalar Poltrona 4 Movimentos",
+      "aba": "Elétricas",
+      "img": "/assets/img/produtos/cama-poltrona-4-movimentos.webp",
+      "destaques": [
+        "4 movimentos elétricos: cabeceira, altura e função poltrona",
+        "Grades de proteção em PEAD inclusas",
+        "Rodízios com freio duplo diagonal"
+      ],
+      "peso": "até 140 kg",
+      "aluguel": 600,
+      "venda": 12100,
+      "descricao": "Cama hospitalar motorizada com 4 movimentos, função poltrona, regulagem de altura e grades de proteção em PEAD, oferecendo conforto, segurança e praticidade no cuidado diário.",
+      "contain": true
+    },
+    {
+      "id": "eletrica-5-movimentos",
+      "nome": "Cama Hospitalar Elétrica 5 Movimentos Pilati",
+      "aba": "Elétricas",
+      "img": "/assets/img/produtos/cama-eletrica-5-movimentos.webp",
+      "destaques": [
+        "5 movimentos elétricos independentes",
+        "Botão de emergência CPR",
+        "Bateria interna para falta de energia"
+      ],
+      "peso": "até 165 kg",
+      "aluguel": 550,
+      "venda": 10500,
+      "descricao": "A Cama Hospitalar Motorizada 5 Movimentos Pilati foi desenvolvida para proporcionar máximo conforto, segurança e praticidade ao paciente e ao cuidador. Equipada com cinco movimentos elétricos, permite ajuste da cabeceira, elevação das pernas, regulagem de altura do leito, posições Trendelenburg e Trendelenburg reverso. Conta com botão de emergência CPR, bateria interna para funcionamento em quedas de energia, controle integrado nas grades laterais, rodízios com freio central e estrutura em aço carbono com pintura eletrostática de alta resistência. É uma excelente opção para hospitais, clínicas, instituições de longa permanência e atendimento domiciliar (Home Care).",
+      "contain": true
+    },
+    {
+      "id": "magnum-3-movimentos",
+      "nome": "Cama Motorizada Magnum 3 Movimentos Pilati",
+      "aba": "Elétricas",
+      "img": "/assets/img/produtos/cama-magnum-3-movimentos.webp",
+      "destaques": [
+        "3 movimentos elétricos: cabeceira, pernas e altura do leito",
+        "Motores silenciosos, rápidos e potentes",
+        "Controle individual das posições"
+      ],
+      "peso": "até 150 kg",
+      "aluguel": 700,
+      "venda": 10400,
+      "descricao": "Cama hospitalar motorizada com 3 movimentos, regulagem de altura, grades laterais e rodas, desenvolvida para oferecer mais conforto, segurança e praticidade ao paciente e ao cuidador.",
+      "contain": true
+    },
+    {
+      "id": "centauro-colchao-acoplado",
+      "nome": "Cama Motorizada Centauro com Colchão Acoplado Pilati",
+      "aba": "Elétricas",
+      "img": "/assets/img/produtos/cama-centauro-colchao-acoplado.webp",
+      "destaques": [
+        "2 movimentos elétricos: cabeceira e pernas",
+        "Controle remoto para acionamento dos movimentos",
+        "Colchão acoplado com design moderno"
+      ],
+      "peso": "até 120 kg",
+      "aluguel": null,
+      "venda": 6350,
+      "descricao": "Cama hospitalar motorizada com colchão acoplado e 2 movimentos, desenvolvida para proporcionar conforto, segurança e praticidade em ambientes hospitalares e domiciliares.",
+      "contain": true
+    },
+    {
+      "id": "manual-3-movimentos",
+      "nome": "Cama Hospitalar Manual 3 Movimentos",
+      "aba": "Manuais",
+      "img": "/assets/img/produtos/cama-manual-3-movimentos.webp",
+      "destaques": [
+        "3 movimentos: cabeceira, peseira e altura do leito",
+        "Grades basculantes de proteção inclusas",
+        "Acompanha Colchão hospitalar"
+      ],
+      "peso": "até 150 kg",
+      "aluguel": 250,
+      "venda": 4900,
+      "descricao": "Cama Hospitalar Manual com 3 movimentos, regulagem de altura e grades basculantes, proporcionando mais conforto, segurança e praticidade para pacientes e cuidadores.",
+      "contain": true
+    },
+    {
+      "id": "manual-2-movimentos",
+      "nome": "Cama Hospitalar Manual 2 Movimentos",
+      "aba": "Manuais",
+      "img": "/assets/img/produtos/cama-manual-2-movimentos.webp",
+      "destaques": [
+        "2 movimentos manuais: cabeceira e elevação das pernas",
+        "Capacidade para até 150 kg distribuídos",
+        "Rodízios com trava de segurança"
+      ],
+      "peso": "até 150 kg",
+      "aluguel": null,
+      "venda": 2400,
+      "descricao": "Cama hospitalar manual com 2 movimentos, desenvolvida para proporcionar conforto, segurança e praticidade durante a recuperação e os cuidados diários do paciente.",
+      "contain": true
+    },
+    {
+      "id": "berco-hospitalar",
+      "nome": "Berço Hospitalar Manual Mobimed",
+      "aba": "Manuais",
+      "img": "/assets/img/produtos/cama-berco-hospitalar.webp",
+      "destaques": [
+        "Movimentos manuais para tronco e pernas",
+        "Estrutura resistente em aço carbono",
+        "Acabamento em pintura eletrostática de fácil higienização"
+      ],
+      "peso": null,
+      "aluguel": 600,
+      "venda": null,
+      "descricao": "O Berço Hospitalar Manual Mobimed foi desenvolvido para atender às necessidades do cuidado neonatal, proporcionando conforto, estabilidade e segurança ao recém-nascido. Sua estrutura em aço carbono com pintura eletrostática garante alta resistência e durabilidade, enquanto o sistema manual de regulagem permite diferentes posicionamentos para facilitar os cuidados médicos e o bem-estar do paciente.",
+      "contain": true
+    },
+    {
+      "id": "colchao-pneumatico",
+      "nome": "Colchão Pneumático Anti Escaras Air Plus Dellamed",
+      "aba": "Colchão e acessórios",
+      "img": "/assets/img/produtos/cama-colchao-pneumatico.webp",
+      "destaques": [
+        "Sistema de pressão alternada automático",
+        "130 células de ar para melhor distribuição da pressão",
+        "Compressor silencioso para uso contínuo"
+      ],
+      "peso": "até 135 kg",
+      "aluguel": 90,
+      "venda": 305,
+      "descricao": "O Colchão Pneumático Hospitalar Anti Escaras Air Plus Dellamed utiliza um moderno sistema de pressão alternada que promove a redistribuição dos pontos de apoio do corpo através da alternância automática das células de ar. Indicado para pacientes com mobilidade reduzida ou acamados por longos períodos, oferece maior conforto, funcionamento silencioso e instalação simples sobre colchões convencionais, sendo ideal para uso domiciliar, hospitalar, clínicas e instituições de longa permanência.",
+      "contain": true
+    },
+    {
+      "id": "elevacao-eletrica",
+      "nome": "Elevação Elétrica para Cama Levita-Pro",
+      "aba": "Colchão e acessórios",
+      "img": "/assets/img/produtos/cama-elevacao-eletrica.webp",
+      "destaques": [
+        "Controle remoto para ajuste elétrico do encosto",
+        "Inclinação regulável de 0° a 80°",
+        "Movimento suave, silencioso e seguro"
+      ],
+      "peso": "até 150 kg",
+      "aluguel": 290,
+      "venda": 2900,
+      "descricao": "A Elevação Elétrica Levita-Pro LF02 Ortho Pauher foi desenvolvida para oferecer mais conforto e praticidade durante atividades como alimentação, leitura, descanso e recuperação pós-operatória. Seu sistema motorizado permite ajustar a inclinação do encosto de forma suave e silenciosa através de controle remoto, proporcionando maior autonomia ao usuário e reduzindo o esforço do cuidador. Pode ser instalada sobre camas convencionais, sendo uma excelente solução para uso residencial e Home Care.",
+      "contain": true
+    }
+  ],
+  "poltronas": [
+    {
+      "id": "eletrica-massageador",
+      "nome": "Poltrona Elétrica com Massageador",
+      "aba": "Elétricas",
+      "img": "/assets/img/produtos/poltrona-eletrica-massageador.webp",
+      "destaques": [
+        "Sistema de elevação assistida para sentar e levantar com mais facilidade",
+        "Massagem de ar zonificada lombar com tecnologia ZenFlow™",
+        "Controle remoto intuitivo"
+      ],
+      "peso": "até 150 kg",
+      "aluguel": 800,
+      "venda": 7900,
+      "descricao": "Poltrona reclinável motorizada com elevação assistida, massageador lombar e controle remoto, indicada para recuperação pós-cirúrgica, mobilidade reduzida e mais conforto em casa.",
+      "contain": true
+    },
+    {
+      "id": "eletrica-lift",
+      "nome": "Poltrona Elétrica com Elevação (Lift)",
+      "aba": "Elétricas",
+      "img": "/assets/img/produtos/poltrona-eletrica-lift.webp",
+      "destaques": [
+        "Sistema de elevação elétrica (Lift)",
+        "Reclinação elétrica por controle remoto",
+        "Apoio para os pés integrado"
+      ],
+      "peso": null,
+      "aluguel": 500,
+      "venda": 4900,
+      "descricao": "Poltrona reclinável elétrica com sistema Lift, desenvolvida para oferecer mais conforto, autonomia e segurança durante o descanso e a recuperação.",
+      "contain": true
+    },
+    {
+      "id": "auxiliar-cuidador",
+      "nome": "Poltrona Reclinável para Acompanhante",
+      "aba": "Acompanhante",
+      "img": "/assets/img/produtos/poltrona-auxiliar-cuidador.webp",
+      "destaques": [
+        "Encosto reclinável com amortecedor a gás",
+        "Acionamento independente para apoio dos pés",
+        "Estrutura em aço carbono de alta resistência"
+      ],
+      "peso": null,
+      "aluguel": 200,
+      "venda": 2900,
+      "descricao": "Poltrona reclinável hospitalar com encosto ajustável em qualquer posição, acionamento independente para os pés e estrutura reforçada em aço carbono, proporcionando conforto e durabilidade para pacientes e acompanhantes.",
+      "contain": true
+    }
   ]
 }

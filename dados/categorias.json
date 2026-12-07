@@ -162,5 +162,71 @@
     ],
     "lp": null,
     "card_desc": "Cadeira higiênica para banho e uso no banheiro, com mais segurança."
+  },
+  "cama-hospitalar": {
+    "nome": "Cama hospitalar",
+    "ordem": 5,
+    "title": "Cama Hospitalar: Aluguel e Venda no Rio de Janeiro | Ponto Med",
+    "desc": "Aluguel mensal de cama hospitalar elétrica e manual e cama hospitalar à venda no Rio. Colchão pneumático e acessórios. Lojas no Leblon, Tijuca, Copacabana e Laranjeiras.",
+    "h1": "Cama hospitalar: aluguel e venda no Rio de Janeiro",
+    "h2a": "Aluguel de cama hospitalar",
+    "h2v": "Cama hospitalar à venda",
+    "modelos_h2": "Modelos de cama hospitalar",
+    "modelos_p": "Camas elétricas e manuais, berço hospitalar, colchão pneumático e elevação para cama. Compare e chame a loja mais próxima.",
+    "faq": [
+      [
+        "Qual a diferença entre cama hospitalar manual e elétrica?",
+        "Na manual, os movimentos são feitos por manivela. Na elétrica, por controle remoto, o que facilita para o paciente e para o cuidador."
+      ],
+      [
+        "A cama hospitalar vem com colchão?",
+        "Depende do modelo. Algumas acompanham colchão hospitalar. Confirme com a loja pelo WhatsApp."
+      ],
+      [
+        "Para que serve o colchão pneumático?",
+        "É um colchão de ar com pressão alternada, indicado para quem passa muito tempo acamado, para aliviar os pontos de apoio do corpo."
+      ],
+      [
+        "O aluguel é mensal?",
+        "Sim. Os valores de aluguel no site são por mês."
+      ],
+      [
+        "Vocês entregam?",
+        "Informamos as condições de entrega pelo WhatsApp da loja escolhida."
+      ]
+    ],
+    "lp": null,
+    "card_desc": "Camas hospitalares elétricas e manuais, colchão pneumático e acessórios."
+  },
+  "poltronas": {
+    "nome": "Poltronas",
+    "ordem": 6,
+    "title": "Poltrona Reclinável e Elétrica: Aluguel e Venda no RJ | Ponto Med",
+    "desc": "Aluguel e venda de poltrona elétrica com elevação, poltrona com massageador e poltrona para acompanhante no Rio de Janeiro. Lojas no Leblon, Tijuca, Copacabana e Laranjeiras.",
+    "h1": "Poltronas: aluguel e venda no Rio de Janeiro",
+    "h2a": "Aluguel de poltrona",
+    "h2v": "Poltrona à venda",
+    "modelos_h2": "Modelos de poltrona",
+    "modelos_p": "Poltronas elétricas para sentar e levantar com mais facilidade e poltrona reclinável para acompanhante.",
+    "faq": [
+      [
+        "O que é a poltrona com elevação (lift)?",
+        "É uma poltrona elétrica que inclina o assento para frente, ajudando a pessoa a sentar e levantar com menos esforço."
+      ],
+      [
+        "Posso alugar poltrona para o pós-operatório?",
+        "Sim. O aluguel é mensal. Consulte a disponibilidade com a loja pelo WhatsApp."
+      ],
+      [
+        "Qual poltrona é para acompanhante?",
+        "A Poltrona Reclinável para Acompanhante tem encosto ajustável e apoio para os pés, para quem passa o dia cuidando do paciente."
+      ],
+      [
+        "Vocês entregam?",
+        "Informamos as condições de entrega pelo WhatsApp da loja escolhida."
+      ]
+    ],
+    "lp": null,
+    "card_desc": "Poltronas elétricas com elevação e poltrona reclinável para acompanhante."
   }
 }

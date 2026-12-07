@@ -84,7 +84,7 @@ def header(full=True):
     <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" aria-label="Principal">
       <div class="menu-item"><a href="/produtos">Produtos</a>
-        <div class="submenu"><a href="/cadeira-de-rodas">Cadeira de rodas</a><a href="/muletas">Muletas</a><a href="/andadores">Andadores</a><a href="/cadeira-de-banho">Cadeira de banho</a></div></div>
+        <div class="submenu">__SUBMENU__</div></div>
       <a href="/lojas">Lojas</a>
       <a href="/#como-funciona">Como alugar</a>
       <a href="/perguntas-frequentes">Dúvidas</a>
@@ -96,12 +96,15 @@ def header(full=True):
 FOOTER = """<footer class="rodape">
   <div class="wrap cols">
     <div><h3>Ponto Med</h3><p>Aluguel e venda de materiais hospitalares no Rio de Janeiro.</p><p>Tel.: <a href="tel:+552120426767" data-track="telefone">(21) 2042-6767</a></p></div>
-    <div><h3>Produtos</h3><ul><li><a href="/cadeira-de-rodas">Cadeira de rodas</a></li><li><a href="/muletas">Muletas</a></li><li><a href="/andadores">Andadores</a></li><li><a href="/cadeira-de-banho">Cadeira de banho</a></li><li></ul></div>
+    <div><h3>Produtos</h3><ul>__RODAPE_PROD__</ul></div>
     <div><h3>Lojas</h3><ul><li><a href="/loja-leblon">Leblon</a></li><li><a href="/loja-tijuca">Tijuca</a></li><li><a href="/loja-copacabana">Copacabana</a></li><li><a href="/loja-laranjeiras">Laranjeiras</a></li></ul></div>
     <div><h3>Institucional</h3><ul><li><a href="/perguntas-frequentes">Perguntas frequentes</a></li></ul></div>
   </div>
   <div class="wrap"><p>© <span data-ano></span> Ponto Med. Todos os direitos reservados. <span data-site="razaoSocial"></span> · CNPJ <span data-site="cnpj"></span></p></div>
 </footer>"""
+_CATS = sorted(PRODUTOS.items(), key=lambda kv: kv[1]["ordem"])
+FOOTER = FOOTER.replace("__RODAPE_PROD__", "".join(f'<li><a href="/{s}">{c["nome"]}</a></li>' for s, c in _CATS))
+
 
 def crumbs(items):
     lis = "".join(f'<li><a href="{u}">{n}</a></li>' for n, u in items[:-1]) + f'<li aria-current="page">{items[-1][0]}</li>'
@@ -120,7 +123,7 @@ def faq_html(faq):
 
 def page(path, title, desc, body, schema="", full=True, noindex=False, canon_path=None, body_attr="", og_type="website", sitemap=True, priority="0.7"):
     html = head(title, desc, path, og_type, schema, noindex, canon_path) + f"<body{(' '+body_attr) if body_attr else ''}>\n{GTM_BODY}\n"
-    html += '<a class="skip" href="#conteudo">Ir para o conteúdo</a>\n' + header(full) + f'\n<main id="conteudo">\n{body}\n</main>\n'
+    html += '<a class="skip" href="#conteudo">Ir para o conteúdo</a>\n' + header(full).replace("__SUBMENU__", "".join(f'<a href="/{s}">{c["nome"]}</a>' for s, c in _CATS)) + f'\n<main id="conteudo">\n{body}\n</main>\n'
     html += (FOOTER if full else '<footer class="rodape"><div class="wrap"><p>© <span data-ano></span> Ponto Med</p></div></footer>') + f"\n{SCRIPTS}\n</body>\n</html>\n"
     out = os.path.join(SITE, path.strip("/"), "index.html") if path != "/" else os.path.join(SITE, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -384,11 +387,11 @@ def institucionais():
     body = f"""{crumbs(crumb)}
 <section class="hero-soft"><div class="wrap">
 <h1>Produtos de mobilidade: aluguel e venda no Rio de Janeiro</h1>
-<p class="lead">Cadeira de rodas, muletas, andadores e cadeira de banho. Em cada página você compara aluguel e venda e chama a loja mais próxima no WhatsApp.</p>
+<p class="lead">Cadeira de rodas, muletas, andadores, cadeira de banho, cama hospitalar e poltronas. Em cada página você compara aluguel e venda e chama a loja mais próxima no WhatsApp.</p>
 <div class="tiles" style="margin-top:24px">
 {cards}
 </div></div></section>"""
-    page("/produtos","Produtos de Mobilidade: Aluguel e Venda no RJ | Ponto Med","Cadeira de rodas, muletas, andadores e cadeira de banho para alugar ou comprar no Rio de Janeiro. Veja e fale pelo WhatsApp.",body,bc_schema(crumb),priority="0.9")
+    page("/produtos","Produtos de Mobilidade: Aluguel e Venda no RJ | Ponto Med","Cadeira de rodas, cama hospitalar, muletas, andadores, poltronas e cadeira de banho para alugar ou comprar no Rio de Janeiro. Veja e fale pelo WhatsApp.",body,bc_schema(crumb),priority="0.9")
 
     # lojas hub
     crumb = [("Início","/"),("Lojas","/lojas")]
@@ -409,7 +412,7 @@ def institucionais():
      ("O site vende ou aluga direto?","Não. O site mostra produtos e valores, e o pedido é feito pelo WhatsApp da loja escolhida."),
      ("Vocês entregam?","Informamos as condições de entrega pelo WhatsApp da loja escolhida."),
      ("Posso comprar depois de alugar?","Consulte as condições no WhatsApp da loja."),
-     ("Quais produtos vocês oferecem?","Cadeira de rodas, muletas, andadores e cadeira de banho, para aluguel e venda."),
+     ("Quais produtos vocês oferecem?","Cadeira de rodas, muletas, andadores, cadeira de banho, cama hospitalar, colchão pneumático e poltronas, para aluguel e venda."),
      ("Quais lojas vocês têm?","Leblon, Tijuca, Copacabana e Laranjeiras, no Rio de Janeiro."),
      ("Como peço valores?","Os valores aparecem nas páginas dos produtos. Quando houver dúvida, chame a loja pelo WhatsApp.")]
     crumb = [("Início","/"),("Perguntas frequentes","/perguntas-frequentes")]
@@ -442,7 +445,7 @@ def home_page():
   <div class="wrap hero-grid">
     <div>
       <h1>Aluguel e venda de equipamentos de mobilidade no Rio de Janeiro</h1>
-      <p class="lead">Cadeira de rodas, muletas, andadores e muito mais. Escolha entre alugar ou comprar e fale direto no WhatsApp com a loja mais perto de você.</p>
+      <p class="lead">Cadeira de rodas, cama hospitalar, muletas, andadores e muito mais. Escolha entre alugar ou comprar e fale direto no WhatsApp com a loja mais perto de você.</p>
       <div class="hero-cta">
         <button class="btn" data-wa data-tipo="duvida">Falar pelo WhatsApp</button>
         <a class="btn btn--ghost" href="#produtos">Ver produtos</a>
@@ -516,7 +519,7 @@ def home_page():
   </div>
 </section>"""
     page("/", "Aluguel e Venda de Materiais Hospitalares no RJ | Ponto Med",
-         "Alugue ou compre cadeira de rodas, muletas, andadores e cadeira de banho no Rio de Janeiro. 4 lojas: Leblon, Tijuca, Copacabana e Laranjeiras. Chame no WhatsApp.",
+         "Alugue ou compre cadeira de rodas, cama hospitalar, muletas, andadores e poltronas no Rio de Janeiro. 4 lojas: Leblon, Tijuca, Copacabana e Laranjeiras. Chame no WhatsApp.",
          body, schema, sitemap=False)
 
 
