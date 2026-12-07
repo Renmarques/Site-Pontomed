@@ -80,8 +80,8 @@ window.PONTOMED = {
       "nome": "Cadeira de rodas",
       "modelos": [
         {
-          "id": "start-c1",
-          "nome": "Cadeira de Rodas Dobrável Start C1 Ottobock",
+          "id": "dobravel-premium",
+          "nome": "Cadeira de Rodas Dobrável Premium",
           "aluguel": {
             "mensal": 180
           },
@@ -90,10 +90,10 @@ window.PONTOMED = {
           }
         },
         {
-          "id": "vibe-mobil",
-          "nome": "Cadeira de Rodas Dobrável em Alumínio Vibe Mobil",
+          "id": "dobravel-encosto-rebativel",
+          "nome": "Cadeira de Rodas Dobrável com Encosto Rebatível",
           "aluguel": {
-            "mensal": 600
+            "mensal": 180
           },
           "venda": {
             "preco": 2000
@@ -118,10 +118,15 @@ window.PONTOMED = {
           "venda": {
             "preco": 3500
           }
-        },
+        }
+      ]
+    },
+    "transferencia": {
+      "nome": "Transferência",
+      "modelos": [
         {
-          "id": "transferencia-standup",
-          "nome": "Cadeira de Transferência StandUp - Longevitech",
+          "id": "apoio-pernas",
+          "nome": "Cadeira de Transferência com Apoio para Pernas",
           "aluguel": {
             "mensal": 290
           },
@@ -130,8 +135,8 @@ window.PONTOMED = {
           }
         },
         {
-          "id": "transferencia-hidraulica",
-          "nome": "Cadeira de Transferência Car Transfer Hidráulica",
+          "id": "hidraulica-carro",
+          "nome": "Cadeira de Transferência Hidráulica para Carro",
           "aluguel": {
             "mensal": 290
           },
@@ -140,8 +145,8 @@ window.PONTOMED = {
           }
         },
         {
-          "id": "transferencia-flat",
-          "nome": "Cadeira de Transferência Flat Premium - Longevitech",
+          "id": "multifuncional",
+          "nome": "Cadeira de Transferência Multifuncional",
           "aluguel": {
             "mensal": 350
           },
@@ -150,13 +155,23 @@ window.PONTOMED = {
           }
         },
         {
-          "id": "transferencia-geral",
+          "id": "cadeira-de-transferencia",
           "nome": "Cadeira de Transferência",
           "aluguel": {
             "mensal": 350
           },
           "venda": {
             "preco": 6400
+          }
+        },
+        {
+          "id": "guincho",
+          "nome": "Guincho de Transferência Hidráulico",
+          "aluguel": {
+            "mensal": 290
+          },
+          "venda": {
+            "preco": 4300
           }
         }
       ]
@@ -168,7 +183,7 @@ window.PONTOMED = {
           "id": "axilar",
           "nome": "Muleta Axilar",
           "aluguel": {
-            "mensal": 120
+            "mensal": 75
           },
           "venda": {
             "preco": 270
@@ -211,7 +226,7 @@ window.PONTOMED = {
         },
         {
           "id": "articulado",
-          "nome": "Andador Alumínio Dobrável Articulado",
+          "nome": "Andador Articulado Dobrável",
           "aluguel": {
             "mensal": 60
           },
@@ -241,7 +256,7 @@ window.PONTOMED = {
         },
         {
           "id": "suporte-antebraco",
-          "nome": "Suporte para Antebraço para Andador Posterior - Mercur",
+          "nome": "Suporte de Antebraço para Andador",
           "aluguel": {
             "mensal": 200
           },
@@ -301,7 +316,7 @@ window.PONTOMED = {
         },
         {
           "id": "eletrica-5-movimentos",
-          "nome": "Cama Hospitalar Elétrica 5 Movimentos Pilati",
+          "nome": "Cama Hospitalar Elétrica 5 Movimentos",
           "aluguel": {
             "mensal": 550
           },
@@ -310,8 +325,8 @@ window.PONTOMED = {
           }
         },
         {
-          "id": "magnum-3-movimentos",
-          "nome": "Cama Motorizada Magnum 3 Movimentos Pilati",
+          "id": "eletrica-3-movimentos-plus",
+          "nome": "Cama Hospitalar Elétrica 3 Movimentos Plus",
           "aluguel": {
             "mensal": 700
           },
@@ -320,8 +335,8 @@ window.PONTOMED = {
           }
         },
         {
-          "id": "centauro-colchao-acoplado",
-          "nome": "Cama Motorizada Centauro com Colchão Acoplado Pilati",
+          "id": "eletrica-2-movimentos-colchao",
+          "nome": "Cama Elétrica 2 Movimentos com Colchão Acoplado",
           "aluguel": {
             "mensal": null
           },
@@ -351,7 +366,7 @@ window.PONTOMED = {
         },
         {
           "id": "berco-hospitalar",
-          "nome": "Berço Hospitalar Manual Mobimed",
+          "nome": "Berço Hospitalar Manual",
           "aluguel": {
             "mensal": 600
           },
@@ -361,7 +376,7 @@ window.PONTOMED = {
         },
         {
           "id": "colchao-pneumatico",
-          "nome": "Colchão Pneumático Anti Escaras Air Plus Dellamed",
+          "nome": "Colchão Pneumático Anti Escaras",
           "aluguel": {
             "mensal": 90
           },
@@ -371,7 +386,7 @@ window.PONTOMED = {
         },
         {
           "id": "elevacao-eletrica",
-          "nome": "Elevação Elétrica para Cama Levita-Pro",
+          "nome": "Elevação Elétrica para Cama",
           "aluguel": {
             "mensal": 290
           },
@@ -396,7 +411,7 @@ window.PONTOMED = {
         },
         {
           "id": "eletrica-lift",
-          "nome": "Poltrona Elétrica com Elevação (Lift)",
+          "nome": "Poltrona Elétrica com Elevação",
           "aluguel": {
             "mensal": 500
           },

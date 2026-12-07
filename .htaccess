@@ -20,6 +20,16 @@ RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
 # Loja da Gavea fechou: o endereco antigo vai para a lista de lojas
 RewriteRule ^loja-gavea(/.*)?$ /lojas [R=301,L]
 
+# Produtos que mudaram de nome ou de categoria
+RewriteRule ^cadeira-de-rodas/start-c1/?$ /cadeira-de-rodas/dobravel-premium [R=301,L]
+RewriteRule ^cadeira-de-rodas/vibe-mobil/?$ /cadeira-de-rodas/dobravel-encosto-rebativel [R=301,L]
+RewriteRule ^cama-hospitalar/magnum-3-movimentos/?$ /cama-hospitalar/eletrica-3-movimentos-plus [R=301,L]
+RewriteRule ^cama-hospitalar/centauro-colchao-acoplado/?$ /cama-hospitalar/eletrica-2-movimentos-colchao [R=301,L]
+RewriteRule ^cadeira-de-rodas/transferencia-standup/?$ /transferencia/apoio-pernas [R=301,L]
+RewriteRule ^cadeira-de-rodas/transferencia-hidraulica/?$ /transferencia/hidraulica-carro [R=301,L]
+RewriteRule ^cadeira-de-rodas/transferencia-flat/?$ /transferencia/multifuncional [R=301,L]
+RewriteRule ^cadeira-de-rodas/transferencia-geral/?$ /transferencia/cadeira-de-transferencia [R=301,L]
+
 # 3) Tirar a barra final: /muletas/ -> /muletas
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^(.+)/$ /$1 [L,R=301]
