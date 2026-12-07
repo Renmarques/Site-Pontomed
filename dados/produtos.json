@@ -1,8 +1,8 @@
 {
   "cadeira-de-rodas": [
     {
-      "id": "start-c1",
-      "nome": "Cadeira de Rodas Dobrável Start C1 Ottobock",
+      "id": "dobravel-premium",
+      "nome": "Cadeira de Rodas Dobrável Premium",
       "aba": "Dobráveis",
       "img": "https://cdn.awsli.com.br/400x400/2495/2495914/produto/404648244/cadeira-de-rodas-start-c1-economy-eb4e4e9a-xtysmkdjtr.jpg",
       "destaques": [
@@ -17,8 +17,8 @@
       "contain": false
     },
     {
-      "id": "vibe-mobil",
-      "nome": "Cadeira de Rodas Dobrável em Alumínio Vibe Mobil",
+      "id": "dobravel-encosto-rebativel",
+      "nome": "Cadeira de Rodas Dobrável com Encosto Rebatível",
       "aba": "Dobráveis",
       "img": "https://cdn.awsli.com.br/400x400/2495/2495914/produto/404649596/cadeira-de-rodas-mobil-em-est-dio-f4599e1b-g9us6993rk.png",
       "destaques": [
@@ -27,7 +27,7 @@
         "Encosto rebatível para facilitar o transporte"
       ],
       "peso": null,
-      "aluguel": 600,
+      "aluguel": 180,
       "venda": 2000,
       "descricao": "Cadeira de rodas em alumínio dobrável, leve e resistente, ideal para uso diário com conforto, segurança e praticidade. O sistema dobrável em X simples e o encosto rebatível facilitam o transporte e o armazenamento.",
       "contain": false
@@ -63,11 +63,13 @@
       "venda": 3500,
       "descricao": "Cadeira de rodas desenvolvida para transporte seguro de pacientes em escadas e superfícies planas, com sistema de rodas triplas que facilita a subida e descida de degraus. A estrutura em alumínio é leve, resistente e dobrável.",
       "contain": false
-    },
+    }
+  ],
+  "transferencia": [
     {
-      "id": "transferencia-standup",
-      "nome": "Cadeira de Transferência StandUp - Longevitech",
-      "aba": "Transferência",
+      "id": "apoio-pernas",
+      "nome": "Cadeira de Transferência com Apoio para Pernas",
+      "aba": "Cadeiras de transferência",
       "img": "https://cdn.awsli.com.br/400x400/2495/2495914/produto/404706715/homem-e-andador-ortop-dico-pontomed-9768e7cb-tjzujytfny.png",
       "destaques": [
         "Apoio ergonômico para pernas e braços",
@@ -81,9 +83,9 @@
       "contain": false
     },
     {
-      "id": "transferencia-hidraulica",
-      "nome": "Cadeira de Transferência Car Transfer Hidráulica",
-      "aba": "Transferência",
+      "id": "hidraulica-carro",
+      "nome": "Cadeira de Transferência Hidráulica para Carro",
+      "aba": "Cadeiras de transferência",
       "img": "https://cdn.awsli.com.br/400x400/2495/2495914/produto/404706940/auxiliar-de-transfer-ncia-hospitalar-d2befb0d-a3qbkq51bq.png",
       "destaques": [
         "Sistema de elevação hidráulica com acionamento por pedal",
@@ -97,9 +99,9 @@
       "contain": false
     },
     {
-      "id": "transferencia-flat",
-      "nome": "Cadeira de Transferência Flat Premium - Longevitech",
-      "aba": "Transferência",
+      "id": "multifuncional",
+      "nome": "Cadeira de Transferência Multifuncional",
+      "aba": "Cadeiras de transferência",
       "img": "https://cdn.awsli.com.br/400x400/2495/2495914/produto/404707893/cadeira-higi-nica-laranja-em-est-dio-6305d5af-arz9wy55rm.png",
       "destaques": [
         "Pode ser usada como cadeira, na posição plana e como cadeira comadre",
@@ -113,9 +115,9 @@
       "contain": false
     },
     {
-      "id": "transferencia-geral",
+      "id": "cadeira-de-transferencia",
       "nome": "Cadeira de Transferência",
-      "aba": "Transferência",
+      "aba": "Cadeiras de transferência",
       "img": "https://cdn.awsli.com.br/400x400/2495/2495914/produto/401599370/37ee6d61500d45cc9f8725212bca8f25-29hww6lrc9.png",
       "destaques": [
         "Ideal para transferências entre cadeira, sofá e banheiro",
@@ -127,24 +129,22 @@
       "venda": 6400,
       "descricao": "A cadeira de transferência foi desenvolvida para proporcionar mais segurança e praticidade no cuidado diário. É ideal para transferências entre cadeira, sofá e banheiro, reduzindo o esforço físico do cuidador. Mais conforto, estabilidade e autonomia para o paciente.",
       "contain": false
-    }
-  ],
-  "cadeira-de-banho": [
+    },
     {
-      "id": "higienica",
-      "nome": "Cadeira Higiênica",
-      "aba": "Higiênicas",
-      "img": "https://cdn.awsli.com.br/400x400/2495/2495914/produto/404703144/cadeira-higi-nica-preta-com-assento-branco-ef59537c-0uqf8dylto.png",
+      "id": "guincho",
+      "nome": "Guincho de Transferência Hidráulico",
+      "aba": "Guincho",
+      "img": "/assets/img/produtos/transferencia-guincho.webp",
       "destaques": [
-        "Estrutura em aço carbono com pintura epóxi",
-        "Assento sanitário removível",
-        "Freios bilaterais"
+        "Transferência segura entre cama, cadeira e poltrona",
+        "Sistema hidráulico manual de fácil acionamento",
+        "Freios nas rodas traseiras para maior segurança"
       ],
-      "peso": null,
-      "aluguel": 90,
-      "venda": 330,
-      "descricao": "Cadeira higiênica em aço carbono desenvolvida para proporcionar segurança, conforto e praticidade durante a higiene pessoal de pessoas com mobilidade reduzida.",
-      "contain": false
+      "peso": "até 180 kg",
+      "aluguel": 290,
+      "venda": 4300,
+      "descricao": "Este guincho de transferência foi desenvolvido para auxiliar na transferência de pessoas com mobilidade reduzida entre cama, cadeira de rodas, poltrona, vaso sanitário e outros locais. Seu sistema hidráulico manual oferece movimentação suave e segura, reduzindo significativamente o esforço físico do cuidador e aumentando a segurança durante os deslocamentos. Ideal para uso hospitalar, clínicas, instituições de longa permanência e Home Care.",
+      "contain": true
     }
   ],
   "muletas": [
@@ -159,7 +159,7 @@
         "Ponteiras antiderrapantes"
       ],
       "peso": null,
-      "aluguel": 120,
+      "aluguel": 75,
       "venda": 270,
       "descricao": "Muleta axilar em alumínio para proporcionar estabilidade e alívio de peso nos membros inferiores.",
       "contain": false
@@ -216,7 +216,7 @@
     },
     {
       "id": "articulado",
-      "nome": "Andador Alumínio Dobrável Articulado",
+      "nome": "Andador Articulado Dobrável",
       "aba": "Articulados",
       "img": "https://cdn.awsli.com.br/400x400/2495/2495914/produto/404639724/andador-de-alum-nio-em-fundo-azul-claro-0333ff83-1gwkoota96.png",
       "destaques": [
@@ -264,7 +264,7 @@
     },
     {
       "id": "suporte-antebraco",
-      "nome": "Suporte para Antebraço para Andador Posterior - Mercur",
+      "nome": "Suporte de Antebraço para Andador",
       "aba": "Com apoio",
       "img": "https://lojadacamahospitalar.com.br/images/suporte-antebraco-andador.png",
       "destaques": [
@@ -277,6 +277,24 @@
       "venda": null,
       "descricao": "Suporte anatômico para antebraço desenvolvido para proporcionar maior estabilidade, conforto e segurança durante o uso do andador posterior.",
       "contain": true
+    }
+  ],
+  "cadeira-de-banho": [
+    {
+      "id": "higienica",
+      "nome": "Cadeira Higiênica",
+      "aba": "Higiênicas",
+      "img": "https://cdn.awsli.com.br/400x400/2495/2495914/produto/404703144/cadeira-higi-nica-preta-com-assento-branco-ef59537c-0uqf8dylto.png",
+      "destaques": [
+        "Estrutura em aço carbono com pintura epóxi",
+        "Assento sanitário removível",
+        "Freios bilaterais"
+      ],
+      "peso": null,
+      "aluguel": 90,
+      "venda": 330,
+      "descricao": "Cadeira higiênica em aço carbono desenvolvida para proporcionar segurança, conforto e praticidade durante a higiene pessoal de pessoas com mobilidade reduzida.",
+      "contain": false
     }
   ],
   "cama-hospitalar": [
@@ -330,7 +348,7 @@
     },
     {
       "id": "eletrica-5-movimentos",
-      "nome": "Cama Hospitalar Elétrica 5 Movimentos Pilati",
+      "nome": "Cama Hospitalar Elétrica 5 Movimentos",
       "aba": "Elétricas",
       "img": "/assets/img/produtos/cama-eletrica-5-movimentos.webp",
       "destaques": [
@@ -341,14 +359,14 @@
       "peso": "até 165 kg",
       "aluguel": 550,
       "venda": 10500,
-      "descricao": "A Cama Hospitalar Motorizada 5 Movimentos Pilati foi desenvolvida para proporcionar máximo conforto, segurança e praticidade ao paciente e ao cuidador. Equipada com cinco movimentos elétricos, permite ajuste da cabeceira, elevação das pernas, regulagem de altura do leito, posições Trendelenburg e Trendelenburg reverso. Conta com botão de emergência CPR, bateria interna para funcionamento em quedas de energia, controle integrado nas grades laterais, rodízios com freio central e estrutura em aço carbono com pintura eletrostática de alta resistência. É uma excelente opção para hospitais, clínicas, instituições de longa permanência e atendimento domiciliar (Home Care).",
+      "descricao": "Esta cama hospitalar motorizada de 5 movimentos foi desenvolvida para proporcionar máximo conforto, segurança e praticidade ao paciente e ao cuidador. Equipada com cinco movimentos elétricos, permite ajuste da cabeceira, elevação das pernas, regulagem de altura do leito, posições Trendelenburg e Trendelenburg reverso. Conta com botão de emergência CPR, bateria interna para funcionamento em quedas de energia, controle integrado nas grades laterais, rodízios com freio central e estrutura em aço carbono com pintura eletrostática de alta resistência. É uma excelente opção para hospitais, clínicas, instituições de longa permanência e atendimento domiciliar (Home Care).",
       "contain": true
     },
     {
-      "id": "magnum-3-movimentos",
-      "nome": "Cama Motorizada Magnum 3 Movimentos Pilati",
+      "id": "eletrica-3-movimentos-plus",
+      "nome": "Cama Hospitalar Elétrica 3 Movimentos Plus",
       "aba": "Elétricas",
-      "img": "/assets/img/produtos/cama-magnum-3-movimentos.webp",
+      "img": "/assets/img/produtos/cama-eletrica-3-movimentos-plus.webp",
       "destaques": [
         "3 movimentos elétricos: cabeceira, pernas e altura do leito",
         "Motores silenciosos, rápidos e potentes",
@@ -361,10 +379,10 @@
       "contain": true
     },
     {
-      "id": "centauro-colchao-acoplado",
-      "nome": "Cama Motorizada Centauro com Colchão Acoplado Pilati",
+      "id": "eletrica-2-movimentos-colchao",
+      "nome": "Cama Elétrica 2 Movimentos com Colchão Acoplado",
       "aba": "Elétricas",
-      "img": "/assets/img/produtos/cama-centauro-colchao-acoplado.webp",
+      "img": "/assets/img/produtos/cama-eletrica-2-movimentos-colchao.webp",
       "destaques": [
         "2 movimentos elétricos: cabeceira e pernas",
         "Controle remoto para acionamento dos movimentos",
@@ -410,7 +428,7 @@
     },
     {
       "id": "berco-hospitalar",
-      "nome": "Berço Hospitalar Manual Mobimed",
+      "nome": "Berço Hospitalar Manual",
       "aba": "Manuais",
       "img": "/assets/img/produtos/cama-berco-hospitalar.webp",
       "destaques": [
@@ -421,12 +439,12 @@
       "peso": null,
       "aluguel": 600,
       "venda": null,
-      "descricao": "O Berço Hospitalar Manual Mobimed foi desenvolvido para atender às necessidades do cuidado neonatal, proporcionando conforto, estabilidade e segurança ao recém-nascido. Sua estrutura em aço carbono com pintura eletrostática garante alta resistência e durabilidade, enquanto o sistema manual de regulagem permite diferentes posicionamentos para facilitar os cuidados médicos e o bem-estar do paciente.",
+      "descricao": "Este berço hospitalar manual foi desenvolvido para atender às necessidades do cuidado neonatal, proporcionando conforto, estabilidade e segurança ao recém-nascido. Sua estrutura em aço carbono com pintura eletrostática garante alta resistência e durabilidade, enquanto o sistema manual de regulagem permite diferentes posicionamentos para facilitar os cuidados médicos e o bem-estar do paciente.",
       "contain": true
     },
     {
       "id": "colchao-pneumatico",
-      "nome": "Colchão Pneumático Anti Escaras Air Plus Dellamed",
+      "nome": "Colchão Pneumático Anti Escaras",
       "aba": "Colchão e acessórios",
       "img": "/assets/img/produtos/cama-colchao-pneumatico.webp",
       "destaques": [
@@ -437,12 +455,12 @@
       "peso": "até 135 kg",
       "aluguel": 90,
       "venda": 305,
-      "descricao": "O Colchão Pneumático Hospitalar Anti Escaras Air Plus Dellamed utiliza um moderno sistema de pressão alternada que promove a redistribuição dos pontos de apoio do corpo através da alternância automática das células de ar. Indicado para pacientes com mobilidade reduzida ou acamados por longos períodos, oferece maior conforto, funcionamento silencioso e instalação simples sobre colchões convencionais, sendo ideal para uso domiciliar, hospitalar, clínicas e instituições de longa permanência.",
+      "descricao": "Este colchão pneumático hospitalar anti escaras utiliza um moderno sistema de pressão alternada que promove a redistribuição dos pontos de apoio do corpo através da alternância automática das células de ar. Indicado para pacientes com mobilidade reduzida ou acamados por longos períodos, oferece maior conforto, funcionamento silencioso e instalação simples sobre colchões convencionais, sendo ideal para uso domiciliar, hospitalar, clínicas e instituições de longa permanência.",
       "contain": true
     },
     {
       "id": "elevacao-eletrica",
-      "nome": "Elevação Elétrica para Cama Levita-Pro",
+      "nome": "Elevação Elétrica para Cama",
       "aba": "Colchão e acessórios",
       "img": "/assets/img/produtos/cama-elevacao-eletrica.webp",
       "destaques": [
@@ -453,7 +471,7 @@
       "peso": "até 150 kg",
       "aluguel": 290,
       "venda": 2900,
-      "descricao": "A Elevação Elétrica Levita-Pro LF02 Ortho Pauher foi desenvolvida para oferecer mais conforto e praticidade durante atividades como alimentação, leitura, descanso e recuperação pós-operatória. Seu sistema motorizado permite ajustar a inclinação do encosto de forma suave e silenciosa através de controle remoto, proporcionando maior autonomia ao usuário e reduzindo o esforço do cuidador. Pode ser instalada sobre camas convencionais, sendo uma excelente solução para uso residencial e Home Care.",
+      "descricao": "Esta elevação elétrica para cama foi desenvolvida para oferecer mais conforto e praticidade durante atividades como alimentação, leitura, descanso e recuperação pós-operatória. Seu sistema motorizado permite ajustar a inclinação do encosto de forma suave e silenciosa através de controle remoto, proporcionando maior autonomia ao usuário e reduzindo o esforço do cuidador. Pode ser instalada sobre camas convencionais, sendo uma excelente solução para uso residencial e Home Care.",
       "contain": true
     }
   ],
@@ -465,7 +483,7 @@
       "img": "/assets/img/produtos/poltrona-eletrica-massageador.webp",
       "destaques": [
         "Sistema de elevação assistida para sentar e levantar com mais facilidade",
-        "Massagem de ar zonificada lombar com tecnologia ZenFlow™",
+        "Massagem de ar na região lombar",
         "Controle remoto intuitivo"
       ],
       "peso": "até 150 kg",
@@ -476,18 +494,18 @@
     },
     {
       "id": "eletrica-lift",
-      "nome": "Poltrona Elétrica com Elevação (Lift)",
+      "nome": "Poltrona Elétrica com Elevação",
       "aba": "Elétricas",
       "img": "/assets/img/produtos/poltrona-eletrica-lift.webp",
       "destaques": [
-        "Sistema de elevação elétrica (Lift)",
+        "Sistema de elevação elétrica para sentar e levantar",
         "Reclinação elétrica por controle remoto",
         "Apoio para os pés integrado"
       ],
       "peso": null,
       "aluguel": 500,
       "venda": 4900,
-      "descricao": "Poltrona reclinável elétrica com sistema Lift, desenvolvida para oferecer mais conforto, autonomia e segurança durante o descanso e a recuperação.",
+      "descricao": "Poltrona reclinável elétrica com sistema de elevação, desenvolvida para oferecer mais conforto, autonomia e segurança durante o descanso e a recuperação.",
       "contain": true
     },
     {

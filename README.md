@@ -43,8 +43,8 @@ Cada categoria é uma lista de produtos. Exemplo de um produto:
 
 ```json
 {
-  "id": "start-c1",
-  "nome": "Cadeira de Rodas Dobrável Start C1 Ottobock",
+  "id": "dobravel-premium",
+  "nome": "Cadeira de Rodas Dobrável Premium",
   "aba": "Dobráveis",
   "img": "https://.../foto.png",
   "destaques": ["Estrutura leve em alumínio aeronáutico", "Dobramento rápido em duplo X"],
@@ -58,7 +58,7 @@ Cada categoria é uma lista de produtos. Exemplo de um produto:
 
 | Campo | O que é |
 |---|---|
-| `id` | Nome curto e único, sem acento nem espaço (vira o endereço: `/cadeira-de-rodas/start-c1`). |
+| `id` | Nome curto e único, sem acento nem espaço (vira o endereço: `/cadeira-de-rodas/dobravel-premium`). |
 | `nome` | Nome que aparece no site e na mensagem do WhatsApp. |
 | `aba` | Aba de filtro na lista da categoria. Escreva igual em produtos do mesmo tipo (ex.: `Dobráveis`). Se todos tiverem a mesma aba, as abas não aparecem. |
 | `img` | Endereço da foto. Ideal: baixar a foto, converter para WebP e salvar em `site/assets/img/produtos/`, usando `/assets/img/produtos/nome.webp`. |
