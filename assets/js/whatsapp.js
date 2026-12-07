@@ -57,6 +57,10 @@
     for (var k in extra) obj[k] = extra[k];
     KEYS.forEach(function (key) { if (a[key]) obj[key] = a[key]; });
     window.dataLayer.push(obj);
+    /* Conversao do Google Ads: "Clique no WhatsApp - Site Aluguel" */
+    if (evento === "whatsapp_click" && typeof window.gtag === "function") {
+      window.gtag("event", "conversion", { send_to: "AW-11414789834/3waHCNzLnccdEMq9_8Iq" });
+    }
   }
   window.PMTrack = push;
 
