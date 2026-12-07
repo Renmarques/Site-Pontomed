@@ -41,6 +41,12 @@ SITEMAP = []
 GTM_ID = INFO.get("gtmId") or "GTM-XXXXXXX"
 GTM_HEAD = GTM_HEAD.replace("GTM-XXXXXXX", GTM_ID)
 GTM_BODY = GTM_BODY.replace("GTM-XXXXXXX", GTM_ID)
+# Tag do Google Ads (conta Pontomed 511-664-2790). A conversao "Clique no WhatsApp" dispara em whatsapp.js
+GADS_ID = INFO.get("googleAdsId") or "AW-11414789834"
+GTM_HEAD += f"""
+<!-- Google tag (gtag.js) - Google Ads -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={GADS_ID}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GADS_ID}');</script>"""
 INDEXAR = INFO.get("indexar", True)   # false = pede ao Google para NAO indexar (use na previa do cliente)
 
 def jl(obj, attrs=""):
